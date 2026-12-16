@@ -1,0 +1,2 @@
+﻿# allow demo sqlite for vercel deploy
+# *.sqlite*

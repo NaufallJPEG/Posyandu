@@ -1,0 +1,11 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Schedule extends Model
+{
+    protected $fillable = ['title','date','time','location','description'];
+    protected $casts = ['date' => 'date'];
+}

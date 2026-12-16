@@ -1,0 +1,12 @@
+/node_modules
+/.git
+/tests
+/.phpunit.cache
+.env
+.env.backup
+.env.production
+.phpactor.json
+/storage/*.key
+/storage/logs/*
+npm-debug.log
+yarn-error.log
